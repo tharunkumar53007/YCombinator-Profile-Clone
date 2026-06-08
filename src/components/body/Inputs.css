@@ -1,0 +1,7 @@
+.username-container{
+  display: flex;
+  justify-content: space-between;
+}
+.action-btns{
+  margin: 40px 0px;
+}

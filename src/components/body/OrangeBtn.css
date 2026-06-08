@@ -1,0 +1,26 @@
+.btn-name{
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: bold;
+  font-size: 16px;
+  transition: 0.15s ease;
+  margin-right: 10px;
+}
+.orange-bg{
+  background-color: orangered;
+  color: white;
+}
+.white-bg{
+  color: orange;
+  background-color: white;
+}
+.white-bg:hover{
+  background-color: rgba(240, 240, 240, 0.736);
+}
+.btn-name:hover{
+  opacity: 0.8;
+}
+

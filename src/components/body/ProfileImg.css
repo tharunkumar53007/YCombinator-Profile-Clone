@@ -1,0 +1,14 @@
+.profile-img-container{
+  position: relative;
+  width: fit-content;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+.profile-img-container:hover{
+  opacity: 0.6;
+}
+.fa-pen{
+  position: absolute;
+}

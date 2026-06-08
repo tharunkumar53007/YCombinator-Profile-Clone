@@ -1,0 +1,19 @@
+.header-container{
+  display:flex;
+  justify-content: right;
+  align-items: center;
+  background-color: #f6f6ef;
+  padding: 25px 40px;
+  
+}
+.header-dot{
+  margin: 0px 15px;
+}
+.header-signout{
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+.header-signout:hover {
+  text-decoration:underline;
+}
